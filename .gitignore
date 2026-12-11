@@ -1,0 +1,10 @@
+# 编译中间产物（*.skill 是发布包，需要提交）
+build/
+*.app
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcuserstate
+xcuserdata/
